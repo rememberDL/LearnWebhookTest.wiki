@@ -16,3 +16,4 @@
 1. Select Create the first page. The Create new page template appears.
 
 1. Add some text, and select Save Page. The first page in a Wiki is the Home page.
+test
